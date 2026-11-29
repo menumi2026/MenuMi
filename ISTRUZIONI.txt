@@ -1,0 +1,1 @@
+Estrarre e provare index.html. Per pubblicare caricare tutti i file (tranne questo testo) nella radice GitHub. Conservare backup dei menu. Su iPhone verificare sincronizzazione prima di ricreare icona Home.
